@@ -1,0 +1,60 @@
+{
+  "note": "images/ and images/images/ folders are byte-identical copies; one copy used",
+  "train": {
+    "raw": 28821,
+    "near_blank_removed": 11,
+    "duplicate_copies_removed": 1180,
+    "conflicting_label_groups": 44,
+    "conflicting_label_images_removed": 117
+  },
+  "test": {
+    "raw": 7066,
+    "near_blank_removed": 3,
+    "duplicate_copies_removed": 79,
+    "conflicting_label_groups": 1,
+    "conflicting_label_images_removed": 2,
+    "train_overlap_removed": 502
+  },
+  "final": {
+    "train": {
+      "n": 24763,
+      "per_class": {
+        "angry": 3443,
+        "disgust": 339,
+        "fear": 3504,
+        "happy": 6337,
+        "neutral": 4379,
+        "sad": 4348,
+        "surprise": 2413
+      }
+    },
+    "val": {
+      "n": 2750,
+      "per_class": {
+        "angry": 382,
+        "disgust": 38,
+        "fear": 389,
+        "happy": 704,
+        "neutral": 486,
+        "sad": 483,
+        "surprise": 268
+      }
+    },
+    "test": {
+      "n": 6480,
+      "per_class": {
+        "angry": 893,
+        "disgust": 82,
+        "fear": 916,
+        "happy": 1752,
+        "neutral": 1182,
+        "sad": 1083,
+        "surprise": 572
+      }
+    }
+  },
+  "normalisation": {
+    "mean": 0.505355277631621,
+    "std": 0.25488439899957943
+  }
+}
